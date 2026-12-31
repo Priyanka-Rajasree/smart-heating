@@ -8,9 +8,8 @@ def is_home(hour):
 
 def too_cold(temp, hour):
     #True only if someone is home AND temp is below COMFORT
-    if is_home(hour):
-        if temp < COMFORT:
-            return True
+    if is_home(hour) and (temp < COMFORT):
+        return True
     return False
 
 #bug
