@@ -1,7 +1,7 @@
 import matplotlib.pyplot as plt
 
 LOSS = 0.1      # share of the inside-outside gap lost per hour
-HEAT = 3.0      # degrees added per hour when heater is on
+HEAT = 1.5      # degrees added per hour when heater is on
 
 
 def step(temp, outside, heater_on):
